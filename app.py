@@ -132,6 +132,7 @@ if st.session_state.usuario is None:
     st.markdown(
         """
         <div class="cloud-header">
+            <span class="badge-rol">CloudSABES</span>
             <h1>🎓 Portal de Control Escolar CloudSabes</h1>
             <p>Plataforma académica para consulta de calificaciones, boletas PDF, tareas y registro de asistencias.</p>
         </div>
