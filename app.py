@@ -6,7 +6,7 @@ from datetime import date
 import pandas as pd
 import streamlit as st
 
-from database import DatabaseManager
+from database import Database
 from pdf_generator import generar_boleta_pdf
 
 
